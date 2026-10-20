@@ -4,6 +4,8 @@
 
 **[Supported controllers](Supported-controllers)**
 
+**[Adding a controller](Adding-a-controller)**
+
 **[Files and mapping format](Files-and-mapping-format)**
 
 **Links**

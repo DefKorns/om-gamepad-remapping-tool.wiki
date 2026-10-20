@@ -10,6 +10,7 @@ It is an add-on for [my Options Menu fork](https://github.com/DefKorns/OptionsMe
 
 - [Using the remapper](Using-the-remapper): open it, remap one button or all of them, save and restore
 - [Supported controllers](Supported-controllers): the ready-made profiles, front-port controllers, and what doesn't work
+- [Adding a controller](Adding-a-controller): make a new USB controller work, ship a profile for it, and give its buttons names
 - [Files and mapping format](Files-and-mapping-format): where the mappings live on the console, their permissions, and the file format
 
 ## Install
