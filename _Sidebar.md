@@ -4,6 +4,8 @@
 
 **[Supported controllers](Supported-controllers)**
 
+**[Files and mapping format](Files-and-mapping-format)**
+
 **Links**
 
 - [Source and releases](https://github.com/DefKorns/om-gamepad-remapping-tool)
