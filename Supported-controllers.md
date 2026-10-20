@@ -9,7 +9,7 @@ These work as soon as you plug them in. Buttons are shown by their names (Cross,
 | DualShock 4 | `054c:09cc`, `054c:05c4` | SNES layout: Cross = A, Circle = B, Triangle = X, Square = Y |
 | PlayStation Classic controller | `054c:0cda` | |
 | Xbox 360 wired controller | `045e:028e` | By label: A = A, B = B, X = Y, Y = X |
-| Krom Kumite arcade stick | `0e6f:0180` | By label: Cross/A = A, Circle/B = B, Square/X = X, Triangle/Y = Y. L1/LB, R1/RB, L2/LT, R2/RT, Share, Options and L3/SL, R3/SR are named too. Home, Turbo and Macro send nothing to the console. Set the stick's switch to **D-pad** |
+| Krom Kumite arcade stick | `0e6f:0180` | By label: Cross/A = A, Circle/B = B, Square/X = X, Triangle/Y = Y. L1/LB, R1/RB, L2/LT, R2/RT, Share, Options and L3/SL, R3/SR are named too. The **Home** button leaves the game, like Down+Select. Turbo and Macro aren't mapped. Set the stick's switch to **D-pad** |
 | Krom Kumite, PC mode | `0079:181c` | Profile and names included, but not tested on a real stick |
 
 Any other USB controller works too: pick it in the remapper and map it yourself. Its mapping is saved per USB vendor and product.
