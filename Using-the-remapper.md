@@ -41,6 +41,7 @@ Select **Map all buttons**. It asks for each button in turn, with a progress bar
 - **Front ports:** one mapping, shared by both ports and by any USB controller that has no mapping of its own. The console sees every front-port controller as the same SDL controller (same GUID), so they can't be told apart.
 - **USB controllers:** each model (USB vendor and product) gets its own mapping, and the front ports stay as they are. A USB controller plays as the first free player: player 2 with a controller in port 1, player 1 when port 1 is empty.
 - Plug the front controller in before the USB one. If you plug it in later, both stay as player 1: unplug the USB controller and plug it back in.
+- If you remove the front controller later, the USB controller stays player 2: unplug the USB controller and plug it back in (or restart the console).
 
 A USB controller keeps navigating the menu while you remap it. It only stops responding for a moment while a button is being captured, so the button you press doesn't also move the menu.
 
