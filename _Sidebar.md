@@ -1,3 +1,5 @@
+<!-- markdownlint-disable-file MD036 MD041 -->
+
 **[Home](Home)**
 
 **[Using the remapper](Using-the-remapper)**
